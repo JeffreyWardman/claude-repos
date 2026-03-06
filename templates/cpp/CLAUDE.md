@@ -1,0 +1,12 @@
+## C++ Conventions
+- CMake, C++23, Ninja generator, Clang++ compiler.
+- VCPKG for dependencies (`vcpkg.json` manifest mode).
+- Catch2 for testing (via VCPKG `test` feature).
+- Clang-format: Google style, 140-char column limit, 4-space indent.
+- Clang-tidy naming: `camelBack` for functions/variables, `lower_case` for namespaces.
+- Prefer smart pointers over raw pointers. Use `#pragma once` for include guards.
+- Use `make build_debug` / `make build_release` / `make run_tests` / `make lint` — not cmake directly.
+- Address sanitizer is enabled in test builds on Unix/Clang.
+- ccache is used for build caching; mold linker on Linux, lld on macOS.
+- Commitizen (`cz`) for versioning — `cz bump` not manual git tags.
+- Use Doxygen comment style.

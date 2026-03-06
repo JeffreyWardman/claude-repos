@@ -1,0 +1,14 @@
+## TypeScript Conventions
+- Runtime and package manager: `bun`.
+- TypeScript strict mode (`strict: true` in tsconfig).
+- No `any` — use `unknown` and narrow, or define proper types.
+- Prefer named exports over default exports.
+- Linting and formatting: Biome (`biome check`, `biome format`). No ESLint, no Prettier.
+- UI: shadcn/ui components. Add via `bunx --bun shadcn@latest add <component>`.
+- Routing and SSR: TanStack Start + TanStack Router (file-based routing).
+- Styling: Tailwind CSS v4.
+- Database (if applicable): Drizzle ORM + Drizzle Kit for migrations.
+  - Schema in `src/db/schema.ts`, migrations via `bun drizzle-kit migrate`.
+  - Prefer Drizzle's query builder over raw SQL.
+- Use `vitest` for testing.
+- Commitizen (`cz`) for versioning.

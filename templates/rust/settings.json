@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cargo:*)",
+      "Bash(rustfmt:*)",
+      "Bash(cz:*)"
+    ],
+    "deny": []
+  },
+  "enabledPlugins": {
+    "rust-lsp@claude-plugins-official": true
+  }
+}

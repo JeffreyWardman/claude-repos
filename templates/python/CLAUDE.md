@@ -1,0 +1,11 @@
+## Python Conventions
+- Python 3.13. Use `uv` for environment and dependency management.
+- Ruff for linting and formatting: 140-char line limit, strict rule set.
+- Mypy in strict mode for type checking. Type-annotate all function signatures.
+- Pytest for testing, with parallel execution (`pytest-xdist`).
+- Pre-commit hooks manage ruff, mypy, and commitizen on commit.
+- Commitizen (`cz`) for versioning — `cz bump` not manual git tags.
+- Deptry for dependency hygiene checks.
+- No `print()` for debugging — use logging or pytest's capture fixtures.
+- Prefer `pathlib.Path` over `os.path`.
+- Default dependencies: numpy, pydantic.
